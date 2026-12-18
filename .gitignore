@@ -1,0 +1,7 @@
+practice-target/node_modules/
+practice-target/.env
+practice-target/*.log
+__pycache__/
+*.pyc
+.~lock.*
+practice-target/.git-backup/

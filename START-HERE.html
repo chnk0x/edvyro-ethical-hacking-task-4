@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penetration Test Report and Retest - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path d="M5 10a7 7 0 0 1 14 0v5a7 7 0 1 1-14 0z" opacity=".5"/><path d="M9.75 15.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 0 1.5h-3a.75.75 0 0 1-.75-.75m.75-5.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5zm6.916-7.126a.75.75 0 1 0-.832-1.248l-2.786 1.857a7 7 0 0 1 1.674.687zm1.414 5.834a7 7 0 0 0-.477-1.402l.07-.033l1.798-.72a.75.75 0 1 1 .557 1.393l-1.797.72q-.075.03-.151.042M19 13.75h3a.75.75 0 0 0 0-1.5h-3zm-1.058 4.952q.369-.589.616-1.25a.8.8 0 0 1 .22.052l2 .8a.75.75 0 0 1-.556 1.393l-2-.8a.75.75 0 0 1-.28-.195m-12.5-1.25q.247.661.616 1.25a.75.75 0 0 1-.28.195l-2 .8a.75.75 0 1 1-.557-1.393l2-.8a.8.8 0 0 1 .22-.052M5 12.25H2a.75.75 0 0 0 0 1.5h3zm.648-5.194a7 7 0 0 0-.478 1.402a1 1 0 0 1-.15-.042l-1.798-.72a.75.75 0 0 1 .557-1.392l1.797.719q.038.014.072.033m2.88-3.136L6.584 2.624a.75.75 0 0 1 .832-1.248l2.786 1.857a7 7 0 0 0-1.674.687"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Ethical Hacking &middot; Task 4</div>
+<h1>Penetration Test Report and Retest</h1>
+<p>Produce a professional report for the authorized lab, apply remediations, and verify that the findings are resolved.</p>
+<div class="chips"><span>Beginner-friendly</span><span>4–6 hours</span><span>27 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>The college asked for a decision: can the Vidyanta Notice Board go live? Your report answers it. It explains what you tested and how, what you found and how serious each finding is, and, for the highest risks, the fix you applied and the retest that proves it works.</p><p>Fix in your local copy, one finding per commit, keeping the 10 smoke tests green. Every retest ends as <strong>Fixed, Reduced or Unresolved</strong>, with evidence, and the report closes with an honest view of the risk that remains.</p><p>Authorized, local practice only: test only the lab you set up on your own computer or virtual machine, never scan or probe any other address, and keep real names, passwords and personal data out of everything you submit.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>practice-target/README.md</code></td><td>Start here for the practice target: safety rules, how to run it, test accounts and routes.</td></tr><tr><td><code>practice-target/package.json</code></td><td>Node.js project file: Express is the only dependency.</td></tr><tr><td><code>practice-target/server.js</code></td><td>Starts the target on http://localhost:4871, reachable only from your computer.</td></tr><tr><td><code>practice-target/src/app.js</code></td><td>The routes: login, notices, comments, search, files, profile, admin export.</td></tr><tr><td><code>practice-target/src/views.js</code></td><td>The HTML pages.</td></tr><tr><td><code>practice-target/src/data.js</code></td><td>Seed data: fictional users, notices and comments.</td></tr><tr><td><code>practice-target/vendor/markdown-lite/index.js</code></td><td>A small Markdown library copied into the project (version 0.9.1).</td></tr><tr><td><code>practice-target/vendor/markdown-lite/package.json</code></td><td>The copied library&#x27;s package file (its version number).</td></tr><tr><td><code>practice-target/vendor/markdown-lite/CHANGELOG.md</code></td><td>The copied library&#x27;s change history.</td></tr><tr><td><code>practice-target/public/style.css</code></td><td>Styles for the notice board.</td></tr><tr><td><code>practice-target/uploads/timetable-dec.txt</code></td><td>A sample file served by /files.</td></tr><tr><td><code>practice-target/uploads/exam-rules.txt</code></td><td>A sample file served by /files.</td></tr><tr><td><code>practice-target/.env.example</code></td><td>Example settings for local runs.</td></tr><tr><td><code>practice-target/.gitignore</code></td><td>Keeps node_modules, .env and logs out of Git.</td></tr><tr><td><code>practice-target/test/smoke.test.js</code></td><td>10 smoke tests: features that must keep working after your fixes.</td></tr><tr><td><code>practice-target/test/retest.example.test.js</code></td><td>Two example retests that fail before a fix and pass after it.</td></tr><tr><td><code>scripts/check-isolation.js</code></td><td>Proves the lab answers on 127.0.0.1 and not on your network addresses (as in Task 1).</td></tr><tr><td><code>scripts/baseline.js</code></td><td>Records and checks SHA-256 fingerprints of the target files (as in Task 1).</td></tr><tr><td><code>templates/pentest-report-template.docx</code></td><td>The full report: document control, executive summary, scope, method, rating, findings, retest appendix, residual risk.</td></tr><tr><td><code>report-workbook.xlsx</code></td><td>Findings register, remediation plan, retest log and a summary chart for the report.</td></tr><tr><td><code>guides/writing-the-report.md</code></td><td>Structure, the five-sentence executive summary, usable findings, retest statuses, tone.</td></tr><tr><td><code>guides/remediation-and-retest.md</code></td><td>Fix order, the retest loop, siblings, broken smoke tests, honest residual risk.</td></tr><tr><td><code>templates/proofs.test.js</code></td><td>The proof-test file from Task 3, in case you need to start it now.</td></tr><tr><td><code>examples/example-executive-summary.md</code></td><td>An executive summary for a different app (Shelfwise).</td></tr><tr><td><code>examples/example-retest-appendix.md</code></td><td>A remediation and retest appendix for a different app, with all three statuses.</td></tr><tr><td><code>how-to-submit.md</code></td><td>What goes in the repository and the one link you submit.</td></tr><tr><td><code>checklist.md</code></td><td>Tick these off before you submit.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Copy your findings from Task 3 into the Findings register of <code>report-workbook.xlsx</code>.</li><li>Plan the fixes (Remediation plan), highest severity first, looking for classes of bug.</li><li>For each fix follow <code>guides/remediation-and-retest.md</code>: proof test before, fix, proof test after, smoke tests.</li><li>Write the report from <code>templates/pentest-report-template.docx</code> with <code>guides/writing-the-report.md</code>.</li><li>Write the executive summary last (see <code>examples/example-executive-summary.md</code>).</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Write an executive summary and technical methodology.</li><li>Document confirmed findings with risk ratings and safe evidence.</li><li>Apply or propose remediations for the highest risks.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>An executive summary a principal can act on.</li><li>Findings a developer can reproduce and fix.</li><li>The highest risks fixed, each with failing-then-passing proof and green smoke tests.</li><li>Honest statuses: Reduced and Unresolved where true.</li><li>A residual-risk section with next steps.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>"All fixed" without before-and-after output.</li><li>Fixes that break the smoke tests.</li><li>Jargon or tool names in the executive summary.</li><li>Patching one route when the same bug sits in three.</li><li>Unredacted evidence in the final PDF.</li></ul>
+<h2>Free tools that work for this task</h2><p>Node.js 22 LTS, Git and GitHub, Google Docs or Word (export to PDF), A spreadsheet app for the workbook.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> Sanitized penetration-test report and remediation/retest appendix.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/ethical-hacking-task-4.html">https://edvyro.in/datasets/task-kits/ethical-hacking-task-4.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>

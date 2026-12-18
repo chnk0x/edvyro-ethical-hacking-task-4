@@ -1,0 +1,44 @@
+npm notice run vidyanta-notice-board@0.4.0 retest
+npm notice run node --test --test-reporter=spec test/retest.example.test.js
+✖ RT-example-1: the login cookie cannot be read by page scripts (HttpOnly) (54.821286ms)
+✖ RT-example-2: /files refuses names that leave the uploads folder (16.395284ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 199.688959
+
+✖ failing tests:
+
+test at test/retest.example.test.js:31:1
+✖ RT-example-1: the login cookie cannot be read by page scripts (HttpOnly) (54.821286ms)
+  AssertionError [ERR_ASSERTION]: cookie without HttpOnly: session=c3R1ZGVudC50ZXN0QGV4YW1wbGUuY29t; Path=/
+      at TestContext.<anonymous> (/home/kali/Desktop/task04/edvyro-ethical-hacking-task-4/practice-target/test/retest.example.test.js:37:44)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'session=c3R1ZGVudC50ZXN0QGV4YW1wbGUuY29t; Path=/',
+    expected: /;\s*HttpOnly/i,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at test/retest.example.test.js:40:1
+✖ RT-example-2: /files refuses names that leave the uploads folder (16.395284ms)
+  AssertionError [ERR_ASSERTION]: expected 400 or 404, got 200
+      at TestContext.<anonymous> (/home/kali/Desktop/task04/edvyro-ethical-hacking-task-4/practice-target/test/retest.example.test.js:43:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
